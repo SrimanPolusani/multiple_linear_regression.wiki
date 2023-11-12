@@ -1,4 +1,4 @@
-<img align="middle" width="750" alt="demo two" src="https://github.com/SrimanPolusani/multiple_linear_regression/blob/master/mlg_zs.png?raw=true">
+![Final result](https://github.com/SrimanPolusani/multiple_linear_regression/blob/master/mlg_zs.png?raw=true)
 
 # Description
 <p>This project is built for businesses to make the decision-making process easier. This machine learning project is built from scratch using Numpy for calculations and Matplotlib for data visualization. It can take multiple features as data input. The 'multiple_linear_regressor' object can find cost, compute the gradient, perform gradient descent, visualize the accuracy of the model and can also be used for making predictions from the final model.</p>
